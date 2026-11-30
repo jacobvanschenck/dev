@@ -49,7 +49,8 @@ default-root-container-orientation = 'auto'
 on-focused-monitor-changed = ['move-mouse monitor-lazy-center']
 
 on-window-detected = [
-    { if.app-id = 'com.apple.Preview', run = 'layout floating', },
+    { if.app-id = 'com.apple.Preview', run = 'layout floating' },
+    { if.app-id = 'com.tinyspeck.slackmacgap', if.window-title-regex-substring = 'Huddle', run = 'layout tiling' },
 ]
 
 
@@ -93,11 +94,11 @@ gaps.outer.right =      8
 
 # Monitor sequence number from left to right. 1-based indexing
 [workspace-to-monitor-force-assignment]
-    1 = "main"                            
+    1 = "secondary"                            
     2 = "main"
     3 = "main"
     4 = "main"
-    5 = "secondary"
+    5 = "main"
 
 # 'main' binding mode declaration
 # See: https://nikitabobko.github.io/AeroSpace/guide#binding-modes
