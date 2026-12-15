@@ -96,13 +96,11 @@ alias lg='lazygit'
 alias k='kubectl'
 
 # ---- Overflow ----
-alias yd_server='yarn dev --filter=@getoverflow/server --ui=tui'
-alias yd_dash='yarn dev --filter=@getoverflow/server --filter=@getoverflow/nonprofit-dashboard --ui=tui'
-alias yd_flow='yarn dev --filter=@getoverflow/server --filter=@getoverflow/donor-flows --ui=tui'
-alias yd_profile='yarn dev --filter=@getoverflow/server --filter=@getoverflow/donor-profile --ui=tui'
-alias yd_mc='yarn dev --filter=@getoverflow/server --filter=@getoverflow/mission-control --ui=tui'
-
-alias yt_server='export NODE_OPTIONS="--max-old-space-size=4096" && yarn types --filter=@getoverflow/server --ui=tui'
+alias rd_server='pnpm dev --filter=@getoverflow/server --ui=tui'
+alias rd_dash='pnpm dev --filter=@getoverflow/server --filter=@getoverflow/nonprofit-dashboard --ui=tui'
+alias rd_flow='pnpm dev --filter=@getoverflow/server --filter=@getoverflow/donor-flows --ui=tui'
+alias rd_profile='pnpm dev --filter=@getoverflow/server --filter=@getoverflow/donor-profile --ui=tui'
+alias rd_mc='pnpm dev --filter=@getoverflow/server --filter=@getoverflow/mission-control --ui=tui'
 
 # Function to kill node server on a specific port or report if none found
 kill_node_on_port() {
